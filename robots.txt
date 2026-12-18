@@ -1,0 +1,5 @@
+# MULN: allow all crawlers on every public page
+User-agent: *
+Allow: /
+
+Sitemap: https://www.mulnco.com/sitemap.xml
