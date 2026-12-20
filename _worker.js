@@ -5,7 +5,7 @@
    Secrets: TURNSTILE_SECRET_KEY must be set as an encrypted Cloudflare Pages secret. Nothing secret lives in this file. */
 
 const CANONICAL_HOST = 'www.mulnco.com';
-const ALLOWED_HOSTS = ['www.mulnco.com', 'mulnco.com', 'muln-website.pages.dev', 'muln.pages.dev'];
+const ALLOWED_HOSTS = ['www.mulnco.com', 'mulnco.com', 'muln.pages.dev', 'muln-website.pages.dev'];
 const hostAllowed = (h) => !!h && (ALLOWED_HOSTS.includes(h) || h.endsWith('.muln.pages.dev'));
 
 const HUBSPOT = {
