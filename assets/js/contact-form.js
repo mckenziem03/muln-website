@@ -3,7 +3,7 @@
 (function () {
   'use strict';
 
-  var SITE_KEY = '0x4AAAAAAF1qsVBkCXuZ7E4z';
+  var SITE_KEY = '0x4AAAAAAG5UNNRE9BuqZbot';
   var ENDPOINT = '/api/contact';
   var TIMEOUT_MS = 20000;
 
